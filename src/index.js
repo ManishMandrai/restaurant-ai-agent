@@ -1,6 +1,5 @@
 const express = require("express");
 const cors = require("cors");
-require("dotenv").config();
 const { getAIResponse } = require("./groq");
 const { handleWhatsAppMessage } = require("./webhook");
 
